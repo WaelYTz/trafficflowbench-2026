@@ -4,7 +4,7 @@
 
 2026 IEEE Big Data Cup: TrafficFlowBench. Technical report for the final submission.
 
-**Final result.** The selected submission is Kaggle `tfb-assemble` v51, file `sub_msmU_stF_f0_y7_r3_q80_s80_n85-50_g100_nf5.zip`. It scored **0.88281 on the private leaderboard**, rank 51 of 802, and 0.88076 on public. Everything needed to rebuild it is in the code package: `REPRODUCE.md`, `reproduce.sh`, and the post-T verification logs.
+**Final result.** The selected submission is Kaggle `tfb-assemble` v51, file `sub_msmU_stF_f0_y7_r3_q80_s80_n85-50_g100_nf5.zip`. It scored **0.88281 on the private leaderboard**, rank 51 of 801, and 0.88076 on public. Everything needed to rebuild it is in the code package: `REPRODUCE.md`, `reproduce.sh`, and the post-T verification logs.
 
 ## Abstract
 

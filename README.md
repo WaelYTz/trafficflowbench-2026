@@ -19,7 +19,7 @@ The competition asks for four things on ten synthetic freeway corridors:
 
 | | Score |
 |---|---|
-| Private leaderboard (final) | **0.88281**, rank 51 / 802 |
+| Private leaderboard (final) | **0.88281**, rank **51 of 801** |
 | Public leaderboard | 0.88076 |
 | Task 2 post-T deletion test | 80/80 onset + 80/80 ongoing windows identical |
 
